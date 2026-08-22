@@ -1,8 +1,8 @@
-# 📊 Sales Analytics Dashboard – Power BI
+# 📊 Game Sales Analytics Dashboard – Power BI
 
 ## 📌 Project Overview
 
-This project is an interactive **Sales Analytics Dashboard built using Microsoft Power BI** to analyze sales performance, identify key revenue trends, evaluate product and category performance, and provide actionable business insights.
+This project is an interactive **Game Sales Analytics Dashboard built using Microsoft Power BI** to analyze Game sales performance, identify key revenue trends, evaluate product and category performance, and provide actionable business insights.
 
 The dashboard is designed from a business analyst's perspective, focusing on answering questions such as:
 
@@ -31,7 +31,7 @@ The primary objectives of this project are to:
 
 ---
 
-# 📄 Dashboard – Page 1: Sales Overview
+# 📄 Dashboard – Page 1: Games Sales Overview
 
 The first page provides a **high-level overview of overall sales performance**.
 
@@ -76,7 +76,7 @@ Page 1 helps answer questions such as:
 
 ---
 
-# 📄 Dashboard – Page 2: Detailed Sales Analysis
+# 📄 Dashboard – Page 2: Genre & Platform Analysis
 
 The second page provides a more detailed analysis of sales performance and allows users to drill deeper into the underlying business patterns.
 
@@ -134,6 +134,208 @@ Time-based analysis helps identify growth patterns, fluctuations, and changes in
 Analyzing individual product performance helps businesses understand how much each product contributes to overall revenue.
 
 ---
+
+# 📄 Dashboard – Page 3: Regional & Market Analysis
+The third page focuses on **regional and market-level analysis of video-game sales**. It provides a deeper understanding of how game sales are distributed across different geographical markets and helps identify regions, platforms, genres, and games with stronger market performance.
+
+While Page 1 provides an overall sales overview and Page 2 focuses on detailed game, platform, genre, and publisher analysis, **Page 3 focuses specifically on geographical sales patterns and market contribution**.
+
+---
+
+## 🌍 Regional Sales Analysis
+
+The dashboard compares sales performance across major geographical markets, including:
+
+* **North America (NA) Sales**
+* **Europe (EU) Sales**
+* **Japan (JP) Sales**
+* **Other Regions Sales**
+* **Global Sales**
+
+This analysis helps identify which geographical markets contribute the most to overall game sales.
+
+---
+
+## 📊 Key KPIs
+
+Page 3 highlights important regional performance indicators such as:
+
+* **Total Global Sales**
+* **North America Sales**
+* **Europe Sales**
+* **Japan Sales**
+* **Other Regions Sales**
+* **Top Performing Region**
+
+These KPIs provide a quick comparison of the contribution made by different markets.
+
+---
+
+## 📈 Key Visualizations
+
+The page uses interactive visualizations to analyze regional performance, including:
+
+* Sales by Region
+* Regional Sales Contribution
+* Global Sales by Region
+* Top Games by Regional Sales
+* Platform Performance by Region
+* Genre Performance by Region
+* Regional sales comparisons
+
+These visualizations make it easier to identify differences in market performance and consumer preferences.
+
+---
+
+## 🎮 Regional Game Performance
+
+The dashboard can be used to identify which games perform strongly in individual geographical markets.
+
+For example, users can compare:
+
+* Top games in North America
+* Top games in Europe
+* Top games in Japan
+* Top games across other regions
+
+This helps identify games with **strong global appeal** as well as titles that perform particularly well in specific markets.
+
+---
+
+## 🎯 Genre & Regional Preferences
+
+Regional analysis can also be used to understand how different game genres perform across markets.
+
+Users can compare genres such as:
+
+* Action
+* Sports
+* Shooter
+* Role-Playing
+* Racing
+* Platform
+* Adventure
+* Strategy
+* Simulation
+* Puzzle
+
+This provides insights into differences in genre performance across geographical regions.
+
+---
+
+## 🎮 Platform & Regional Performance
+
+Page 3 also provides an opportunity to analyze how gaming platforms perform across different markets.
+
+The analysis can help answer questions such as:
+
+> Which platform has the highest sales in North America?
+
+> Which platforms perform strongly in Europe?
+
+> Which platforms have a stronger presence in Japan?
+
+> How does platform performance vary between regions?
+
+This can provide useful insights for **platform strategy, game distribution, and market targeting**.
+
+---
+
+## 🔍 Business Questions Answered
+
+Page 3 helps answer important business questions such as:
+
+> Which region contributes the most to global game sales?
+
+> Which region has the highest sales performance?
+
+> Which games perform best in each region?
+
+> Are there differences in game preferences across geographical markets?
+
+> Which genres perform better in specific regions?
+
+> Which platforms are strongest in different markets?
+
+> Which markets could represent potential growth opportunities?
+
+---
+
+## 💡 Key Business Insights
+
+Regional and market analysis can help businesses identify several important patterns:
+
+### 🌎 1. Market Contribution
+
+Comparing regional sales helps identify which markets contribute the largest share of global revenue.
+
+### 🎮 2. Regional Game Preferences
+
+Analyzing game-level sales by region can reveal whether certain titles have stronger appeal in particular markets.
+
+### 🎯 3. Genre Preferences
+
+Comparing genres across regions helps identify differences in consumer preferences and potential opportunities for targeted game development and marketing.
+
+### 🕹️ 4. Platform Preferences
+
+Regional platform analysis can help publishers understand which platforms are more commercially important in different geographical markets.
+
+### 📈 5. Market Opportunities
+
+Identifying regions with comparatively lower sales can help businesses investigate potential opportunities for market expansion, localization, marketing, and distribution.
+
+---
+
+## 🎛️ Interactive Analysis
+
+Users can interact with Page 3 using Power BI slicers and filters to explore regional performance dynamically.
+
+Possible filters include:
+
+* Region
+* Year
+* Platform
+* Genre
+* Publisher
+* Game
+
+This allows users to move from **overall regional performance to detailed market-level analysis**.
+
+---
+
+## 📌 Business Value
+
+Regional & Market Analysis can support decision-making in areas such as:
+
+* Market targeting
+* Game marketing strategies
+* Platform selection
+* Regional distribution
+* Genre selection
+* Localization strategies
+* Revenue planning
+* Market expansion
+
+By combining regional sales with **game, genre, and platform dimensions**, the dashboard provides a more complete understanding of the global video-game market.
+
+---
+
+## 🚀 Skills Demonstrated
+
+Page 3 demonstrates practical skills in:
+
+* Regional Data Analysis
+* Market Analysis
+* Power BI Data Visualization
+* DAX Measures
+* Interactive Filtering
+* Comparative Analysis
+* KPI Development
+* Data Storytelling
+* Business Intelligence
+* Gaming Industry Analytics
+
 
 # 🛠️ Tools & Technologies
 
