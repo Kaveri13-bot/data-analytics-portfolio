@@ -443,11 +443,20 @@ This project demonstrates practical experience in:
 
 # 📌 Conclusion
 
-This Sales Analytics Dashboard demonstrates how raw sales data can be transformed into an **interactive business intelligence solution**.
+This **Game Sales Analytics Dashboard** demonstrates how raw video-game sales data can be transformed into a comprehensive and interactive **Business Intelligence solution** using Power BI.
 
-The two-page dashboard provides both **high-level performance monitoring and detailed sales analysis**, enabling users to identify trends, compare performance, understand product and category contribution, and support data-driven decision-making.
+The **three-page dashboard** provides a complete view of game sales performance:
 
-The project is part of my **Data Analytics / Power BI portfolio** and demonstrates my ability to transform business data into meaningful and actionable visual insights.
+* **Page 1 – Game Sales Overview:** Provides a high-level view of overall sales performance, KPIs, top-selling games, platforms, genres, and publishers.
+* **Page 2 – Detailed Game Sales Analysis:** Enables deeper analysis of game, platform, genre, publisher, and sales performance.
+* **Page 3 – Regional & Market Analysis:** Explores regional sales patterns and market performance across North America, Europe, Japan, and other regions.
+
+Together, these pages enable users to **identify sales trends, compare platforms and genres, evaluate publisher performance, analyze regional markets, and discover the key factors contributing to global game sales**.
+
+The project demonstrates practical skills in **Power BI, Power Query, DAX, data cleaning, data modeling, interactive visualization, KPI development, and business storytelling**.
+
+This project is part of my **Data Analytics / Power BI portfolio** and showcases my ability to transform complex datasets into **meaningful, actionable insights that can support data-driven decision-making in the gaming industry**.
+
 
 ⭐ If you find this project useful, feel free to explore the other dashboards and analytics projects in my portfolio.
 
