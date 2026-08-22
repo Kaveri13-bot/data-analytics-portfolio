@@ -150,14 +150,6 @@ Users can filter the analysis based on different dimensions and explore the sale
 
 ---
 
-## 📷 Dashboard Preview
-
-![Game Sales Dashboard](Dashboard_Page1.png)
-
-![Game Sales Dashboard - Detailed Analysis](Dashboard_Page2.png)
-
----
-
 ## 💡 Key Insights
 
 The dashboard helps identify:
