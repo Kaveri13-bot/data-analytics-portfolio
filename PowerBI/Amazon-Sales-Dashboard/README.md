@@ -117,12 +117,6 @@ The data model was structured to support efficient filtering and interactive das
 
 ---
 
-## 📷 Dashboard Preview
-
-![Amazon Sales Dashboard](Dashboard_Page1.png)
-
----
-
 ## 💡 Business Insights
 
 The dashboard can be used to identify:
@@ -155,9 +149,7 @@ The dashboard can be used to identify:
 ```text
 Amazon-Sales-Dashboard/
 │
-├── Amazon_Sales_Dashboard.pbix
-├── Dashboard_Page1.png
-├── Dashboard_Page2.png
+├── Amazon Dashboard.pbix
 └── README.md
 ```
 
