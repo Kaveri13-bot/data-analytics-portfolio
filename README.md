@@ -1,52 +1,38 @@
-# Game Sales Analysis Dashboard
+# Data Analytics Portfolio
 
-## Overview
+Welcome to my Data Analytics Portfolio.
 
-An interactive Power BI dashboard designed to analyze video game
-sales performance across regions, platforms, genres and publishers.
+This repository contains projects demonstrating my experience with
+Power BI, SQL, Python, data visualization, data cleaning and
+business analysis.
 
-## Tools Used
+## Power BI Projects
 
-- Power BI
-- Power Query
-- DAX
-- Data Visualization
+### 🎮 Game Sales Analysis
+Interactive dashboard analyzing global and regional video game sales.
 
-## Key Analysis
+**Skills:** Power BI | DAX | Power Query | Data Visualization
 
-- Global sales performance
-- Regional sales comparison
-- Top-selling games
-- Platform performance
-- Genre performance
-- Publisher analysis
-- Year-wise sales trends
+### 📊 Sales Performance Dashboard
+Interactive dashboard analyzing sales, revenue, products and regional
+performance.
 
-## Key KPIs
+**Skills:** Power BI | DAX | Power Query
 
-- Total Global Sales
-- Average Global Sales
-- Total Games
-- Top-Selling Game
-- Best Performing Platform
+## SQL Projects
 
-## Dashboard Preview
+### 🚦 Transportation Safety Analysis
 
-![Game Sales Dashboard](dashboard_page1.png)
+SQL-based analysis of transportation safety data using SQL Server.
 
-## Business Questions
+## Python / Machine Learning
 
-1. Which games generate the highest global sales?
-2. Which platforms perform best?
-3. Which genres have the highest sales?
-4. Which publishers dominate the market?
-5. How have game sales changed over time?
+### 👥 Customer Churn Prediction
+Machine learning model to identify customers at risk of churn.
 
-## Skills Demonstrated
+### 👨‍💼 Employee Attrition Prediction
+Machine learning project analyzing factors associated with employee
+attrition.
 
-- Data Cleaning
-- Data Transformation
-- Data Modeling
-- DAX Measures
-- Interactive Visualizations
-- Business Analysis
+### 💰 Sales Forecasting
+Predictive analysis for sales/revenue forecasting.
