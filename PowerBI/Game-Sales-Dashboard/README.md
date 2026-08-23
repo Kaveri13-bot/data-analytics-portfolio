@@ -13,7 +13,7 @@ The dashboard is designed from a business analyst's perspective, focusing on ans
 * Which products or categories require further attention?
 * Where are the major opportunities for improving revenue?
 
-The dashboard consists of **two analytical pages**, each focusing on different aspects of sales performance.
+The dashboard consists of **three analytical pages**, each focusing on different aspects of sales performance.
 
 ---
 
